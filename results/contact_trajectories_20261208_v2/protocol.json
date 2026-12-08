@@ -1,0 +1,83 @@
+{
+  "version": "contact-trajectories-v2",
+  "smoke": false,
+  "horizon": 4,
+  "step_s": 0.05,
+  "splits": {
+    "train": [
+      28100,
+      28101,
+      28102,
+      28103,
+      28104,
+      28105,
+      28106,
+      28107,
+      28108,
+      28109,
+      28110,
+      28111,
+      28112,
+      28113,
+      28114,
+      28115,
+      28116,
+      28117,
+      28118,
+      28119,
+      28120,
+      28121,
+      28122,
+      28123,
+      28124,
+      28125,
+      28126,
+      28127,
+      28128,
+      28129,
+      28130,
+      28131
+    ],
+    "test": [
+      28200,
+      28201,
+      28202,
+      28203,
+      28204,
+      28205,
+      28206,
+      28207,
+      28208,
+      28209,
+      28210,
+      28211,
+      28212,
+      28213,
+      28214,
+      28215,
+      28216,
+      28217,
+      28218,
+      28219
+    ]
+  },
+  "variants": [
+    "long",
+    "coast"
+  ],
+  "out_of_range": "odd test families use shifted edge, friction and lower support height ranges",
+  "observation_axes": [
+    "rear_x",
+    "top_z"
+  ],
+  "offline_dense_channels": [
+    "time_s",
+    "rear_x",
+    "top_z",
+    "vx",
+    "vz",
+    "table_contact",
+    "pusher_contact",
+    "ground_contact"
+  ]
+}

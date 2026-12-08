@@ -1,0 +1,220 @@
+{
+  "train_recordings": 64,
+  "test_recordings": 40,
+  "test_impacts": 11,
+  "position": {
+    "supported": {
+      "50": {
+        "available": 1018,
+        "total": 1098,
+        "p95_cm": {
+          "kinematic": 1.0218208352208675,
+          "single_branch": 0.853046644540994,
+          "markov": 0.853046644540994,
+          "most_likely_branch": 0.853046644540994
+        }
+      },
+      "100": {
+        "available": 1007,
+        "total": 1087,
+        "p95_cm": {
+          "kinematic": 2.034144103539385,
+          "single_branch": 0.9074807358256123,
+          "markov": 0.9074807358256123,
+          "most_likely_branch": 0.9074807358256123
+        }
+      },
+      "150": {
+        "available": 996,
+        "total": 1076,
+        "p95_cm": {
+          "kinematic": 3.34126146396733,
+          "single_branch": 0.9300162205215641,
+          "markov": 0.9300162205215641,
+          "most_likely_branch": 0.9300162205215641
+        }
+      },
+      "200": {
+        "available": 985,
+        "total": 1065,
+        "p95_cm": {
+          "kinematic": 5.103366395514783,
+          "single_branch": 0.9308650159699103,
+          "markov": 0.9434986718038993,
+          "most_likely_branch": 0.9308650159699103
+        }
+      }
+    },
+    "crosses_edge": {
+      "50": {
+        "available": 11,
+        "total": 11,
+        "p95_cm": {
+          "kinematic": 2.2256044471077336,
+          "single_branch": 0.9765834353480551,
+          "markov": 1.307644309705809,
+          "most_likely_branch": 1.3825895492883167
+        }
+      },
+      "100": {
+        "available": 22,
+        "total": 22,
+        "p95_cm": {
+          "kinematic": 6.4522914800647815,
+          "single_branch": 1.7533576974665412,
+          "markov": 1.7533576974665412,
+          "most_likely_branch": 1.8341950793260133
+        }
+      },
+      "150": {
+        "available": 33,
+        "total": 33,
+        "p95_cm": {
+          "kinematic": 12.622941446931693,
+          "single_branch": 2.639059266445835,
+          "markov": 3.241582514411747,
+          "most_likely_branch": 4.280614061058027
+        }
+      },
+      "200": {
+        "available": 43,
+        "total": 43,
+        "p95_cm": {
+          "kinematic": 18.673439513361263,
+          "single_branch": 4.456045227883383,
+          "markov": 4.032136670550195,
+          "most_likely_branch": 7.649042001900841
+        }
+      }
+    },
+    "free_flight": {
+      "50": {
+        "available": 36,
+        "total": 36,
+        "p95_cm": {
+          "kinematic": 4.452250474391835,
+          "single_branch": 3.233874420774721,
+          "markov": 3.233874420774721,
+          "most_likely_branch": 3.233874420774721
+        }
+      },
+      "100": {
+        "available": 25,
+        "total": 25,
+        "p95_cm": {
+          "kinematic": 10.30935781813859,
+          "single_branch": 5.469792113265188,
+          "markov": 5.469792113265188,
+          "most_likely_branch": 5.469792113265188
+        }
+      },
+      "150": {
+        "available": 14,
+        "total": 14,
+        "p95_cm": {
+          "kinematic": 18.65463704609377,
+          "single_branch": 7.669826480686695,
+          "markov": 7.669826480686695,
+          "most_likely_branch": 7.669826480686695
+        }
+      },
+      "200": {
+        "available": 4,
+        "total": 4,
+        "p95_cm": {
+          "kinematic": 29.365720610517947,
+          "single_branch": 9.754665855028122,
+          "markov": 9.754665855028122,
+          "most_likely_branch": 9.754665855028122
+        }
+      }
+    },
+    "crosses_impact": {
+      "50": {
+        "available": 11,
+        "total": 11,
+        "p95_cm": {
+          "kinematic": 13.244572312847245,
+          "single_branch": 1.6817889935177581,
+          "markov": 1.6817889935177581,
+          "most_likely_branch": 1.6817889935177581
+        }
+      },
+      "100": {
+        "available": 22,
+        "total": 22,
+        "p95_cm": {
+          "kinematic": 27.60195509195235,
+          "single_branch": 3.5264960799297396,
+          "markov": 3.5264960799297396,
+          "most_likely_branch": 3.5264960799297396
+        }
+      },
+      "150": {
+        "available": 33,
+        "total": 33,
+        "p95_cm": {
+          "kinematic": 44.43778045580162,
+          "single_branch": 4.1820846942643195,
+          "markov": 4.1820846942643195,
+          "most_likely_branch": 4.1820846942643195
+        }
+      },
+      "200": {
+        "available": 44,
+        "total": 44,
+        "p95_cm": {
+          "kinematic": 63.41561141747463,
+          "single_branch": 4.626390423036825,
+          "markov": 4.626390423036825,
+          "most_likely_branch": 4.626390423036825
+        }
+      }
+    },
+    "after_impact": {
+      "50": {
+        "available": 84,
+        "total": 84,
+        "p95_cm": {
+          "kinematic": 13.876979036791063,
+          "single_branch": 1.682657775339028,
+          "markov": 1.682657775339028,
+          "most_likely_branch": 1.682657775339028
+        }
+      },
+      "100": {
+        "available": 84,
+        "total": 84,
+        "p95_cm": {
+          "kinematic": 27.741568378540876,
+          "single_branch": 2.1646520993482126,
+          "markov": 2.1646520993482126,
+          "most_likely_branch": 2.1646520993482126
+        }
+      },
+      "150": {
+        "available": 84,
+        "total": 84,
+        "p95_cm": {
+          "kinematic": 43.99697687737036,
+          "single_branch": 1.1808162485678748,
+          "markov": 1.1808162485678748,
+          "most_likely_branch": 1.1808162485678748
+        }
+      },
+      "200": {
+        "available": 84,
+        "total": 84,
+        "p95_cm": {
+          "kinematic": 62.78775938162753,
+          "single_branch": 1.1323920339984699,
+          "markov": 1.1323920339984699,
+          "most_likely_branch": 1.1323920339984699
+        }
+      }
+    }
+  },
+  "inference_p95_ms": 0.07950500139486394,
+  "single_path_windows": 1097,
+  "multi_path_windows": 63
+}

@@ -1,0 +1,68 @@
+{
+  "version": "workbench-support-switching-v3",
+  "smoke": true,
+  "families": {
+    "train": [
+      27100,
+      27101,
+      27102,
+      27103,
+      27104,
+      27105,
+      27106,
+      27107,
+      27108,
+      27109,
+      27110,
+      27111,
+      27112,
+      27113,
+      27114,
+      27115
+    ],
+    "validation": [
+      27200,
+      27201,
+      27202,
+      27203,
+      27204,
+      27205,
+      27206,
+      27207
+    ],
+    "test": [
+      27300,
+      27301,
+      27302,
+      27303,
+      27304,
+      27305,
+      27306,
+      27307,
+      27308,
+      27309,
+      27310,
+      27311
+    ]
+  },
+  "step_s": 0.05,
+  "horizon": 4,
+  "camera_age_s": 0.01,
+  "camera_delivery_s": 0.008,
+  "target_validation_window_fpr": 0.05,
+  "held_out_layouts": "odd test families extend edge and friction ranges",
+  "runtime_inputs": [
+    "simulated depth ranges",
+    "noisy pusher encoder",
+    "issued commands"
+  ],
+  "offline_labels": [
+    "loss of table support",
+    "ground truth position",
+    "supported motion mode"
+  ],
+  "source_references": [
+    "https://github.com/rlabbe/filterpy/blob/master/filterpy/kalman/IMM.py",
+    "https://proceedings.mlr.press/v54/linderman17a.html"
+  ]
+}

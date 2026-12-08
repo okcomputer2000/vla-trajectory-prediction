@@ -1,0 +1,626 @@
+{
+  "28100_long": {
+    "edge_error_m": 0.0029492503721134794,
+    "landing_height_error_m": 0.0009241619565480141,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28100_coast": {
+    "edge_error_m": 0.0029492503721134794,
+    "landing_height_error_m": 0.0009241619565480141,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28101_long": {
+    "edge_error_m": 0.0009607430362245789,
+    "landing_height_error_m": 0.002328410584397436,
+    "max_free_acceleration_error_mps2": 1.5987211554602254e-14,
+    "observed_frames": 34
+  },
+  "28101_coast": {
+    "edge_error_m": 0.0009607430362245789,
+    "landing_height_error_m": 0.002328410584397436,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28102_long": {
+    "edge_error_m": 0.0033691745915169075,
+    "landing_height_error_m": 0.001649566981399564,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28102_coast": {
+    "edge_error_m": 0.0033691745915169075,
+    "landing_height_error_m": 0.001649566981399564,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28103_long": {
+    "edge_error_m": 0.004900529925001396,
+    "landing_height_error_m": 0.0017587911631639364,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28103_coast": {
+    "edge_error_m": 0.004900529925001396,
+    "landing_height_error_m": 0.0017587911631639364,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28104_long": {
+    "edge_error_m": 0.003805398021804185,
+    "landing_height_error_m": 0.0005199104653694636,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28104_coast": {
+    "edge_error_m": 0.003805398021804185,
+    "landing_height_error_m": 0.0005199104653694636,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28105_long": {
+    "edge_error_m": 0.0005399017688884067,
+    "landing_height_error_m": 0.0012153324647694863,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28105_coast": {
+    "edge_error_m": 0.0005399017688884067,
+    "landing_height_error_m": 0.0012153324647694863,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28106_long": {
+    "edge_error_m": 0.0009515456293316543,
+    "landing_height_error_m": 0.000423895705931987,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28106_coast": {
+    "edge_error_m": 0.0009515456293316543,
+    "landing_height_error_m": 0.000423895705931987,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28107_long": {
+    "edge_error_m": 0.0010415423718733025,
+    "landing_height_error_m": 0.0021414774802639286,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28107_coast": {
+    "edge_error_m": 0.0010415423718733025,
+    "landing_height_error_m": 0.0021414774802639286,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28108_long": {
+    "edge_error_m": 0.002984903612011397,
+    "landing_height_error_m": 0.0018384642440791438,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28108_coast": {
+    "edge_error_m": 0.002984903612011397,
+    "landing_height_error_m": 0.0018384642440791438,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28109_long": {
+    "edge_error_m": 0.0030846222544182733,
+    "landing_height_error_m": 0.0018817595185015301,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28109_coast": {
+    "edge_error_m": 0.0030846222544182733,
+    "landing_height_error_m": 0.0018817595185015301,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28110_long": {
+    "edge_error_m": 0.003112428857009908,
+    "landing_height_error_m": 0.0016787691113301778,
+    "max_free_acceleration_error_mps2": 4.085620730620576e-14,
+    "observed_frames": 34
+  },
+  "28110_coast": {
+    "edge_error_m": 0.003112428857009908,
+    "landing_height_error_m": 0.0016787691113301778,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28111_long": {
+    "edge_error_m": 0.0033360162035232094,
+    "landing_height_error_m": 0.0009001209111799413,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28111_coast": {
+    "edge_error_m": 0.0033360162035232094,
+    "landing_height_error_m": 0.0009001209111799413,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28112_long": {
+    "edge_error_m": 0.0016284354023571035,
+    "landing_height_error_m": 0.0009009450600589997,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28112_coast": {
+    "edge_error_m": 0.0016284354023571035,
+    "landing_height_error_m": 0.0009009450600589997,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28113_long": {
+    "edge_error_m": 0.0014984558346653742,
+    "landing_height_error_m": 0.0020055976409854986,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28113_coast": {
+    "edge_error_m": 0.0014984558346653742,
+    "landing_height_error_m": 0.0020055976409854986,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28114_long": {
+    "edge_error_m": 0.003322597947683817,
+    "landing_height_error_m": 0.0011670836793992584,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28114_coast": {
+    "edge_error_m": 0.003322597947683817,
+    "landing_height_error_m": 0.0011670836793992584,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28115_long": {
+    "edge_error_m": 0.001662607338118103,
+    "landing_height_error_m": 0.0014156546084695965,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28115_coast": {
+    "edge_error_m": 0.001662607338118103,
+    "landing_height_error_m": 0.0014156546084695965,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28116_long": {
+    "edge_error_m": 0.0014857258664352502,
+    "landing_height_error_m": 0.0015721792751483554,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28116_coast": {
+    "edge_error_m": 0.0014857258664352502,
+    "landing_height_error_m": 0.0015721792751483554,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28117_long": {
+    "edge_error_m": 0.004497681377635454,
+    "landing_height_error_m": 0.0008408117180952329,
+    "max_free_acceleration_error_mps2": 1.5987211554602254e-14,
+    "observed_frames": 34
+  },
+  "28117_coast": {
+    "edge_error_m": 0.004497681377635454,
+    "landing_height_error_m": 0.0008408117180952329,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28118_long": {
+    "edge_error_m": 0.0008291094008209543,
+    "landing_height_error_m": 0.0011898644176086964,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28118_coast": {
+    "edge_error_m": 0.0008291094008209543,
+    "landing_height_error_m": 0.0011898644176086964,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28119_long": {
+    "edge_error_m": 0.002141740996498852,
+    "landing_height_error_m": 0.002131682039895208,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28119_coast": {
+    "edge_error_m": 0.002141740996498852,
+    "landing_height_error_m": 0.002131682039895208,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28120_long": {
+    "edge_error_m": 0.0028657104989489174,
+    "landing_height_error_m": 0.0019756031809596286,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28120_coast": {
+    "edge_error_m": 0.0028657104989489174,
+    "landing_height_error_m": 0.0019756031809596286,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28121_long": {
+    "edge_error_m": 0.0012107161957190943,
+    "landing_height_error_m": 0.0012410787548219893,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28121_coast": {
+    "edge_error_m": 0.0012107161957190943,
+    "landing_height_error_m": 0.0012410787548219893,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28122_long": {
+    "edge_error_m": 0.0015841287230125567,
+    "landing_height_error_m": 0.0008209869645360302,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28122_coast": {
+    "edge_error_m": 0.0015841287230125567,
+    "landing_height_error_m": 0.0008209869645360302,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28123_long": {
+    "edge_error_m": 0.0031733373098218887,
+    "landing_height_error_m": 0.001132757265317516,
+    "max_free_acceleration_error_mps2": 1.5987211554602254e-14,
+    "observed_frames": 34
+  },
+  "28123_coast": {
+    "edge_error_m": 0.0031733373098218887,
+    "landing_height_error_m": 0.001132757265317516,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28124_long": {
+    "edge_error_m": 0.002311251874632936,
+    "landing_height_error_m": 0.002205801452586656,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28124_coast": {
+    "edge_error_m": 0.002311251874632936,
+    "landing_height_error_m": 0.002205801452586656,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28125_long": {
+    "edge_error_m": 0.0008219690041209038,
+    "landing_height_error_m": 0.001653485615028344,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28125_coast": {
+    "edge_error_m": 0.0008219690041209038,
+    "landing_height_error_m": 0.001653485615028344,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28126_long": {
+    "edge_error_m": 0.00422254731596039,
+    "landing_height_error_m": 0.0009485909761020872,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28126_coast": {
+    "edge_error_m": 0.00422254731596039,
+    "landing_height_error_m": 0.0009485909761020872,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28127_long": {
+    "edge_error_m": 0.0018609516753620853,
+    "landing_height_error_m": 0.000984244394501746,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28127_coast": {
+    "edge_error_m": 0.0018609516753620853,
+    "landing_height_error_m": 0.000984244394501746,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28128_long": {
+    "edge_error_m": 0.0029525108849930565,
+    "landing_height_error_m": 0.0018060731355713372,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28128_coast": {
+    "edge_error_m": 0.0029525108849930565,
+    "landing_height_error_m": 0.0018060731355713372,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28129_long": {
+    "edge_error_m": 0.0012879480916816732,
+    "landing_height_error_m": 0.0009791274542449158,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28129_coast": {
+    "edge_error_m": 0.0012879480916816732,
+    "landing_height_error_m": 0.0009791274542449158,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28130_long": {
+    "edge_error_m": 0.002210249748080678,
+    "landing_height_error_m": 0.0013035873233615547,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28130_coast": {
+    "edge_error_m": 0.002210249748080678,
+    "landing_height_error_m": 0.0013035873233615547,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28131_long": {
+    "edge_error_m": 0.004311674858993281,
+    "landing_height_error_m": 0.001757528548910453,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28131_coast": {
+    "edge_error_m": 0.004311674858993281,
+    "landing_height_error_m": 0.001757528548910453,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28200_long": {
+    "edge_error_m": 0.003668823922582859,
+    "landing_height_error_m": 0.001184160194625819,
+    "max_free_acceleration_error_mps2": 4.085620730620576e-14,
+    "observed_frames": 34
+  },
+  "28200_coast": {
+    "edge_error_m": 0.003668823922582859,
+    "landing_height_error_m": 0.001184160194625819,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28201_long": {
+    "edge_error_m": 0.0027008995796798385,
+    "landing_height_error_m": 0.0012515741060545454,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28201_coast": {
+    "edge_error_m": 0.0027008995796798385,
+    "landing_height_error_m": 0.0012515741060545454,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28202_long": {
+    "edge_error_m": 0.0018757625989222898,
+    "landing_height_error_m": 0.001332329546941416,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28202_coast": {
+    "edge_error_m": 0.0018757625989222898,
+    "landing_height_error_m": 0.001332329546941416,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28203_long": {
+    "edge_error_m": 0.0029417673372429953,
+    "landing_height_error_m": 0.0018574517380938738,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28203_coast": {
+    "edge_error_m": 0.0029417673372429953,
+    "landing_height_error_m": 0.0018574517380938738,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28204_long": {
+    "edge_error_m": 0.0015442675918456404,
+    "landing_height_error_m": 0.00047612706808723704,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28204_coast": {
+    "edge_error_m": 0.0015442675918456404,
+    "landing_height_error_m": 0.00047612706808723704,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28205_long": {
+    "edge_error_m": 0.004143339786077088,
+    "landing_height_error_m": 0.0013624688861746947,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28205_coast": {
+    "edge_error_m": 0.004143339786077088,
+    "landing_height_error_m": 0.0013624688861746947,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28206_long": {
+    "edge_error_m": 0.0027518909852406875,
+    "landing_height_error_m": 0.001650389542559208,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28206_coast": {
+    "edge_error_m": 0.0027518909852406875,
+    "landing_height_error_m": 0.001650389542559208,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28207_long": {
+    "edge_error_m": 0.0036556687067723637,
+    "landing_height_error_m": 0.0016357206418812775,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28207_coast": {
+    "edge_error_m": 0.0036556687067723637,
+    "landing_height_error_m": 0.0016357206418812775,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28208_long": {
+    "edge_error_m": 0.002160778871552138,
+    "landing_height_error_m": 0.0009405806513711895,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28208_coast": {
+    "edge_error_m": 0.002160778871552138,
+    "landing_height_error_m": 0.0009405806513711895,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28209_long": {
+    "edge_error_m": 0.0007365194961655164,
+    "landing_height_error_m": 0.000525908862240132,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28209_coast": {
+    "edge_error_m": 0.0007365194961655164,
+    "landing_height_error_m": 0.000525908862240132,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28210_long": {
+    "edge_error_m": 0.001224226965026512,
+    "landing_height_error_m": 0.0020469640743754486,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28210_coast": {
+    "edge_error_m": 0.001224226965026512,
+    "landing_height_error_m": 0.0020469640743754486,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28211_long": {
+    "edge_error_m": 0.0020196441344461635,
+    "landing_height_error_m": 0.001491307586139981,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28211_coast": {
+    "edge_error_m": 0.0020196441344461635,
+    "landing_height_error_m": 0.001491307586139981,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28212_long": {
+    "edge_error_m": 0.0040544349187927875,
+    "landing_height_error_m": 0.0012368908067603712,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28212_coast": {
+    "edge_error_m": 0.0040544349187927875,
+    "landing_height_error_m": 0.0012368908067603712,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28213_long": {
+    "edge_error_m": 0.004258323850949097,
+    "landing_height_error_m": 0.0011352683271689812,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28213_coast": {
+    "edge_error_m": 0.004258323850949097,
+    "landing_height_error_m": 0.0011352683271689812,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28214_long": {
+    "edge_error_m": 0.0014855016525838621,
+    "landing_height_error_m": 0.0012547612199479419,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28214_coast": {
+    "edge_error_m": 0.0014855016525838621,
+    "landing_height_error_m": 0.0012547612199479419,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28215_long": {
+    "edge_error_m": 0.004207023358795303,
+    "landing_height_error_m": 0.0007250599451604223,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28215_coast": {
+    "edge_error_m": 0.004207023358795303,
+    "landing_height_error_m": 0.0007250599451604223,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28216_long": {
+    "edge_error_m": 0.0017200465515817137,
+    "landing_height_error_m": 0.0009054124785621426,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28216_coast": {
+    "edge_error_m": 0.0017200465515817137,
+    "landing_height_error_m": 0.0009054124785621426,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28217_long": {
+    "edge_error_m": 0.003519809606986113,
+    "landing_height_error_m": 0.0010184079508793464,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28217_coast": {
+    "edge_error_m": 0.003519809606986113,
+    "landing_height_error_m": 0.0010184079508793464,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28218_long": {
+    "edge_error_m": 0.0017199560842691142,
+    "landing_height_error_m": 0.000463974988045332,
+    "max_free_acceleration_error_mps2": 1.5987211554602254e-14,
+    "observed_frames": 34
+  },
+  "28218_coast": {
+    "edge_error_m": 0.0017199560842691142,
+    "landing_height_error_m": 0.000463974988045332,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  },
+  "28219_long": {
+    "edge_error_m": 0.0032969409421675644,
+    "landing_height_error_m": 0.0020043156297087222,
+    "max_free_acceleration_error_mps2": 9.592326932761353e-14,
+    "observed_frames": 34
+  },
+  "28219_coast": {
+    "edge_error_m": 0.0032969409421675644,
+    "landing_height_error_m": 0.0020043156297087222,
+    "max_free_acceleration_error_mps2": 0.0,
+    "observed_frames": 34
+  }
+}
