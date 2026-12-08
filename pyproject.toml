@@ -1,15 +1,25 @@
 [project]
-name = "vla-safety-lab"
-version = "0.2.0"
-requires-python = ">=3.12,<3.13"
-dependencies = ["httpx>=0.28,<1", "z3-solver>=4.13,<5", "rtamt==0.4.10", "pillow>=11,<13", "tokenizers>=0.22,<0.23"]
+name = "predictive-vla-guard"
+version = "0.1.0"
+description = "Coupled learned dynamics and step-level VLA action inspection"
+requires-python = ">=3.11,<3.14"
+dependencies = ["numpy>=1.26,<3", "torch>=2.5,<3"]
+
+[project.optional-dependencies]
+simulation = ["mujoco>=2.3.7,<4", "scipy>=1.10", "matplotlib>=3.7"]
+workbench = ["mujoco==2.3.7", "robosuite==1.4.1", "scipy>=1.10", "Pillow>=10", "opencv-python>=4.8,<5", "matplotlib>=3.7"]
+vision = ["transformers>=4.49,<5", "torch>=2.6,<3", "Pillow>=10"]
+acceleration = ["numba>=0.61,<1"]
 
 [project.scripts]
-semantic-guard = "safety_guard.cli:main"
+predictive-guard = "predictive_guard.cli:main"
 
 [build-system]
 requires = ["setuptools>=75"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
-include = ["safety_guard*"]
+include = ["predictive_guard*"]
+
+[tool.setuptools.package-data]
+predictive_guard = ["assets/*.json"]

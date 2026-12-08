@@ -9,6 +9,7 @@ results/
 *.npz
 tools/
 models/
+external/
 downloads/
 data/
 experiments/

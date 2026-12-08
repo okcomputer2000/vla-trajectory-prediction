@@ -1,0 +1,826 @@
+{
+  "source": "robosuite 1.4.1 Panda + PandaGripper fixed robot description; no episode state",
+  "root": "robot0_base",
+  "eef_body": "gripper0_eef",
+  "links": [
+    {
+      "name": "robot0_base",
+      "parent": -1,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "joint_index": -1,
+      "joint_type": "fixed",
+      "axis": [
+        0,
+        0,
+        0
+      ],
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "robot0_link0",
+      "parent": 0,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "joint_index": -1,
+      "joint_type": "fixed",
+      "axis": [
+        0,
+        0,
+        0
+      ],
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "robot0_link1",
+      "parent": 1,
+      "position": [
+        0.0,
+        0.0,
+        0.333
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "joint_index": 0,
+      "joint_type": "hinge",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "anchor": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "robot0_link2",
+      "parent": 2,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        [
+          1.0000000000000002,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0000000000000002
+        ],
+        [
+          -0.0,
+          -1.0000000000000002,
+          0.0
+        ]
+      ],
+      "joint_index": 1,
+      "joint_type": "hinge",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "anchor": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "robot0_link3",
+      "parent": 3,
+      "position": [
+        0.0,
+        -0.316,
+        0.0
+      ],
+      "rotation": [
+        [
+          1.0000000000000002,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0000000000000002
+        ],
+        [
+          0.0,
+          1.0000000000000002,
+          0.0
+        ]
+      ],
+      "joint_index": 2,
+      "joint_type": "hinge",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "anchor": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "robot0_link4",
+      "parent": 4,
+      "position": [
+        0.0825,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        [
+          1.0000000000000002,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0000000000000002
+        ],
+        [
+          0.0,
+          1.0000000000000002,
+          0.0
+        ]
+      ],
+      "joint_index": 3,
+      "joint_type": "hinge",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "anchor": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "robot0_link5",
+      "parent": 5,
+      "position": [
+        -0.0825,
+        0.384,
+        0.0
+      ],
+      "rotation": [
+        [
+          1.0000000000000002,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0000000000000002
+        ],
+        [
+          -0.0,
+          -1.0000000000000002,
+          0.0
+        ]
+      ],
+      "joint_index": 4,
+      "joint_type": "hinge",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "anchor": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "robot0_link6",
+      "parent": 6,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        [
+          1.0000000000000002,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0000000000000002
+        ],
+        [
+          0.0,
+          1.0000000000000002,
+          0.0
+        ]
+      ],
+      "joint_index": 5,
+      "joint_type": "hinge",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "anchor": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "robot0_link7",
+      "parent": 7,
+      "position": [
+        0.088,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        [
+          1.0000000000000002,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0000000000000002
+        ],
+        [
+          0.0,
+          1.0000000000000002,
+          0.0
+        ]
+      ],
+      "joint_index": 6,
+      "joint_type": "hinge",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "anchor": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "robot0_right_hand",
+      "parent": 8,
+      "position": [
+        0.0,
+        0.0,
+        0.1065
+      ],
+      "rotation": [
+        [
+          0.7067582031744227,
+          0.7074551874469941,
+          0.0
+        ],
+        [
+          -0.7074551874469941,
+          0.7067582031744227,
+          -0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "joint_index": -1,
+      "joint_type": "fixed",
+      "axis": [
+        0,
+        0,
+        0
+      ],
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "gripper0_right_gripper",
+      "parent": 9,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        [
+          0.0,
+          1.0000000000000002,
+          0.0
+        ],
+        [
+          -1.0000000000000002,
+          0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.0000000000000002
+        ]
+      ],
+      "joint_index": -1,
+      "joint_type": "fixed",
+      "axis": [
+        0,
+        0,
+        0
+      ],
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "gripper0_eef",
+      "parent": 10,
+      "position": [
+        0.0,
+        0.0,
+        0.097
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "joint_index": -1,
+      "joint_type": "fixed",
+      "axis": [
+        0,
+        0,
+        0
+      ],
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "gripper0_leftfinger",
+      "parent": 10,
+      "position": [
+        0.0,
+        0.0,
+        0.0524
+      ],
+      "rotation": [
+        [
+          0.0,
+          -1.0000000000000002,
+          0.0
+        ],
+        [
+          1.0000000000000002,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0000000000000002
+        ]
+      ],
+      "joint_index": 7,
+      "joint_type": "slide",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "anchor": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "gripper0_finger_joint1_tip",
+      "parent": 12,
+      "position": [
+        0.0,
+        0.0085,
+        0.056
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "joint_index": -1,
+      "joint_type": "fixed",
+      "axis": [
+        0,
+        0,
+        0
+      ],
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "gripper0_rightfinger",
+      "parent": 10,
+      "position": [
+        0.0,
+        0.0,
+        0.0524
+      ],
+      "rotation": [
+        [
+          0.0,
+          -1.0000000000000002,
+          0.0
+        ],
+        [
+          1.0000000000000002,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0000000000000002
+        ]
+      ],
+      "joint_index": 8,
+      "joint_type": "slide",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "anchor": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "gripper0_finger_joint2_tip",
+      "parent": 14,
+      "position": [
+        0.0,
+        -0.0085,
+        0.056
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "joint_index": -1,
+      "joint_type": "fixed",
+      "axis": [
+        0,
+        0,
+        0
+      ],
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "mount0_base",
+      "parent": 0,
+      "position": [
+        0.0,
+        0.0,
+        0.01
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "joint_index": -1,
+      "joint_type": "fixed",
+      "axis": [
+        0,
+        0,
+        0
+      ],
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "mount0_controller_box",
+      "parent": 16,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "joint_index": -1,
+      "joint_type": "fixed",
+      "axis": [
+        0,
+        0,
+        0
+      ],
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "mount0_pedestal_feet",
+      "parent": 16,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "joint_index": -1,
+      "joint_type": "fixed",
+      "axis": [
+        0,
+        0,
+        0
+      ],
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "mount0_torso",
+      "parent": 16,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "joint_index": -1,
+      "joint_type": "fixed",
+      "axis": [
+        0,
+        0,
+        0
+      ],
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "reference": 0.0
+    },
+    {
+      "name": "mount0_pedestal",
+      "parent": 16,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "joint_index": -1,
+      "joint_type": "fixed",
+      "axis": [
+        0,
+        0,
+        0
+      ],
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "reference": 0.0
+    }
+  ]
+}
